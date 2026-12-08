@@ -1,0 +1,12 @@
+name: New Environment
+values:
+  - key: base_url
+    value: ''
+  - key: patient_token
+    value: ''
+  - key: doctor_token
+    value: ''
+  - key: doctor_id
+    value: ''
+  - key: appointment_id
+    value: ''
